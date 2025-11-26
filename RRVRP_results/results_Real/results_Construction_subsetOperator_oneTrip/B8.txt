@@ -1,0 +1,2 @@
+route time: 339,050
+vehicle num: 8

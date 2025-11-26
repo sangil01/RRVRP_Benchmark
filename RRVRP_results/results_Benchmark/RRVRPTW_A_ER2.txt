@@ -1,0 +1,3 @@
+All time = 162.608 s
+route time: 93,495
+vehicle num: 4

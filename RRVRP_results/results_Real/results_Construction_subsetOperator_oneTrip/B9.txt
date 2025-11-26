@@ -1,0 +1,2 @@
+route time: 216,933
+vehicle num: 6

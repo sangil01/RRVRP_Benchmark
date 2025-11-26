@@ -1,0 +1,7 @@
+Location	Container_size	Container_type	Available_num
+6470526	20.0	1	5
+6470526	30.0	1	10
+6470526	40.0	1	10
+6470527	40.0	1	5
+6470528	30.0	1	5
+6470528	40.0	1	5

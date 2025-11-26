@@ -1,0 +1,2 @@
+vehid	starttm	endtm	startlocId	lunchduration	lunchstart	lunchend	endlocId	vehcap	containertyp	containersize
+2016	12600	70200	1409247	1800	27000	34200	1409247	2	0	0

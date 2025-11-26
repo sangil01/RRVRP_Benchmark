@@ -1,0 +1,7 @@
+Location	Container_size	Container_type	Available_num
+27654825	30.0	1	5
+27654825	40.0	2	5
+27654825	40.0	1	5
+27654826	40.0	2	5
+27654826	40.0	1	5
+27654824	30.0	1	5

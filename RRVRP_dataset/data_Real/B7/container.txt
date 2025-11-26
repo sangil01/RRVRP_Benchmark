@@ -1,0 +1,5 @@
+Location	Container_size	Container_type	Available_num
+8681389	30.0	1	5
+8681389	40.0	2	5
+8681389	30.0	2	15
+8681388	30.0	1	5

@@ -1,0 +1,2 @@
+vehid	starttm	endtm	startlocId	lunchduration	lunchstart	lunchend	endlocId	vehcap	containertyp	containersize
+2	0	100000	1	100	100	300	1	2	2	10
