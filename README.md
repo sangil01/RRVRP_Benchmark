@@ -15,11 +15,11 @@ This directory contains all the Roll-on Roll-off Vehicle Routing Problem (RRVRP)
 
 * **:card_index_dividers: `data_MILP/`**
     * **Contents:** Synthetic instances (A1 to A15).
-    * **Format Note:** Please refer to the dedicated `README.md` within the [`📁data_MILP`](https://github.com/sangil01/RRVRP_Benchmark/tree/main/RRVRP_dataset/data_MILP) folder for details on the instance file format.
+    * **Format Note:** Please refer to the dedicated `README.md` within the [`📁data_MILP`](https://github.com/sangil01/RRVRP_Benchmark/tree/main/RRVRP_datasets/data_MILP) folder for details on the instance file format.
 
 * **:card_index_dividers: `data_Real/`**
     * **Contents:** Real-world instances (B1 to B20). 
-    * **Format Note:** Please refer to the dedicated `README.md` within the [`📁data_Real`](https://github.com/sangil01/RRVRP_Benchmark/tree/main/RRVRP_dataset/data_Real) folder for details on the instance file format.
+    * **Format Note:** Please refer to the dedicated `README.md` within the [`📁data_Real`](https://github.com/sangil01/RRVRP_Benchmark/tree/main/RRVRP_datasets/data_Real) folder for details on the instance file format.
 
 ---
 
