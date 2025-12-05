@@ -50,3 +50,15 @@ This file defines the characteristics of the available vehicle fleet.
 | `vehcap` | Maximum carrying capacity of the vehicle (1 or 2). |
 | `containertyp` | Initial inventory on board:<br>• `0`: No container.<br>• `Non-zero`: Type of the **empty** container currently loaded. |
 | `containersize` | Initial inventory on board:<br>• `0`: No container.<br>• `Non-zero`: Size of the **empty** container currently loaded. |
+
+## 3. od.txt
+
+This file serves as the **Origin-Destination Time Matrix**, providing explicit travel times between all valid stops.
+
+| Column | Description |
+| :--- | :--- |
+| `From` | `stopid` of the starting stop. |
+| `To` | `stopid` of the destination stop. |
+| `Time (s)` | **Travel time** between the two stops, in seconds. |
+
+---
