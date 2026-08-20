@@ -48,7 +48,7 @@ This directory contains all output files and logs generated from the computation
 
 ## 💻 Code and Executables
 
-The PALNS implementation relies on a proprietary optimization engine provided by the company and therefore cannot be released as open-source code. Executable files may be provided upon reasonable request, subject to applicable redistribution restrictions. Please contact the corresponding author for further information.
+The executable program and an accompanying user guide can be provided upon reasonable request.
 
 ---
 
